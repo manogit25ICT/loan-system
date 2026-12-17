@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.sqlite3
+.venv/
+venv/
+
+# Django runtime
+backend/logs/
+backend/media/
+backend/staticfiles/
+
+# Node
+frontend/node_modules/
+frontend/build/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+backend/.env
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Deployment logs
+*.log
